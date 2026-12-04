@@ -5,9 +5,9 @@
   --qershia: #5D0703;
   --kremi:#EEDCC8;
   --kremi-celet: #fbf5ee;
-  --letra: #fffdf9;
-  --boja-teksti: #35100d;
-  --e-zhehte: #8b7569;
+  --e-bardh: #fffdf9;
+  --e-zeze: #35100d;
+  --e-kafte: #8b7569;
   --vija: #ead8c6;
 
 }
@@ -62,4 +62,92 @@ a {
 .navigimi-kryesor a.aktiv{
   color: #fff7ee;
   border-color: var(--kremi);
+}
+.kontejneri{
+  width: min(1120px, 88%);
+  margin: 35px auto;
+}
+.baneri{
+  min-height: 350px;
+  padding: 48px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  overflow: hidden;
+  border-radius: 23px;
+  background-color: var(--qershia);
+  color: var(--kremi);
+}
+.mbititulli{
+  margin: 0 0 10px;
+  color: #a77a6c;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.baneri .mbititulli{
+  color: #d5a99a;
+}
+h1,h2,h3,p{
+  margin-top: 0;
+}
+h1{
+  margin-bottom: 14px;
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 59px);
+  line-height: 1.08;
+  font-weight: 500;
+}
+h1 em{
+  color: #e8c9a9;
+}
+h2{
+  margin: 0;
+  color: var(--qershia);
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: 500;
+}
+h3{
+  color: var(--qershia);
+}
+.teksti-baner{
+  max-width: 500px;
+  color: #e4cbbb;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.veprimet-baneri{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+.butoni {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 20px;
+    border: 0;
+    border-radius: 28px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    transition: transform .2s, opacity .2s;
+}
+.butoni:hover{
+  transform: translateY(-2px);
+  opacity: .92;
+}
+.butoni-celet{
+  background: var(--kremi);
+  color: var(--qershia);
+}
+.butoni.erret{
+  background: var(--qershia);
+  color: var(--kremi);
 }
