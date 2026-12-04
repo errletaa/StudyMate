@@ -1,9 +1,65 @@
 * {
   box-sizing: border-box;
 }
+:root {
+  --qershia: #5D0703;
+  --kremi:#EEDCC8;
+  --kremi-celet: #fbf5ee;
+  --letra: #fffdf9;
+  --boja-teksti: #35100d;
+  --e-zhehte: #8b7569;
+  --vija: #ead8c6;
 
+}
+html {
+ scroll-behavior: smooth;
+}
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #fff5f7;
+  color: var(--boja-teksti);
+  background: var(--kremi-celet);
+}
+a {
+  color: inherit;
+}
+.faqja-kryesore{
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: var(--qershia);
+  color: var(--kremi);
+}
+.logoja{
+  color: var(--kremi);
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.shenja-logos{
+  color: #f3d3b4;
+  margin-right: 6px;
+}
+.navigimi-kryesor{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 27px;
+}
+.navigimi-kryesor a{
+  color: #f1ddcc;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 9px 0;
+  border-bottom: 2px solid transparent;
+}
+.navigimi-kryesor a:hover,
+.navigimi-kryesor a.aktiv{
+  color: #fff7ee;
+  border-color: var(--kremi);
 }
