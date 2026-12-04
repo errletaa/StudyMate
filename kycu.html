@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Mate | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="koka-faqes">
+    <a class="logoja" href="index.html">
+        <span class="shenja-logos">
+            ✦
+        </span> 
+        Study Mate
+    </a>
+    <nav class="navigimi-kryesor" aria-label="Navigimi kryesor">
+      <a href="index.html">
+        Ballina
+    </a>
+    <a href="detyrat.html">
+        Detyrat
+    </a>
+    <a href="plani.html">
+        Plani
+    </a>
+      <a class="aktiv" href="kycu.html">
+        Login
+    </a>
+    <a href="regjistrohu.html">
+        Register
+    </a>
+    <a href="cilesimet.html">
+        Settings
+    </a>
+    </nav>
+  </header>
+  <main class="kontejneri kontejneri-autentikimit">
+    <section class="karta-autentikimit">
+      <div class="titulli-autentikimit">
+        <p class="mbititulli">
+            MIRË SE U KTHEVE
+        </p>
+        <h1>
+            Kyçu në 
+            <em>
+                llogarinë tënde.
+            </em>
+        </h1>
+        <p class="e-zbehte">
+            Vazhdo organizimin e ditës me Study Mate.
+        </p>
+    </div>
+      <form id="formaKycjes" class="forma-vertikale">
+        <label class="fusha">
+            Email
+            <input id="emailiKycjes" type="email" placeholder="emri@email.com" required>
+        </label>
+        <label class="fusha">
+            Fjalëkalimi
+          <span class="mbulesa-fjalekalimit">
+            <input id="fjalekalimiKycjes" type="password" placeholder="Shkruaj fjalëkalimin" minlength="6" required>
+            <button class="shfaq-fjalekalimin" type="button" data-objektivi="fjalekalimiKycjes">
+                Shfaq
+            </button>
+        </span>
+        </label>
+        <label class="etiketa-zgjedhjes">
+            <input type="checkbox" id="mbamMeTeKycur">
+             Më mbaj të kyçur në këtë pajisje
+            </label>
+        <button class="butoni butoni-erret butoni-i-plote" type="submit">
+            Login
+        </button>
+        <p id="mesazhiKycjes" class="mesazhi-formes" aria-live="polite">
+            </p>
+      </form>
+      <p class="kalimi-autentikimit">
+        Nuk ke llogari? 
+        <a href="regjistrohu.html">
+            Regjistrohu këtu
+        </a>
+        .
+    </p>
+    </section>
+  </main>
+  <footer class="fundi-faqes">
+    <p>
+        Study Mate 
+        <span>
+            ♥
+        </span> 
+        Mëso me plan, arrij me vetëbesim.
+    </p>
+</footer>
+    <script src="js/skripta.js">
+
+    </script>
+  <script src="js/autentikimi.js" >
+    
+  </script>
+</body>
+</html>
