@@ -151,3 +151,73 @@ h3{
   background: var(--qershia);
   color: var(--kremi);
 }
+.butoni-kontur{
+  background: transparent;
+  color: var(--qershia);
+  border: 1px solid #c9a998;
+}
+.lidhja-tekst{
+  color: var(--kremi);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.arti-baneri{
+  width: 300px;
+  height: 230px;
+  position: relative;
+  flex: 0 0 300px;
+}
+.dielli-art{
+  position: absolute;
+  top: 20px;
+  left: 65px;
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  background: #84251b;
+}
+.libri-art{
+  position: absolute;
+  width: 145px;
+  height: 185px;
+  border-radius: 8px 15px 15px 8px;
+  box-shadow: 8px 12px 22px #25030055;
+}
+.libri-nje{
+    top: 28px;
+    left: 48px;
+    display: grid;
+    place-items: center;
+    transform: rotate(-8deg);
+    border-left: 9px solid #c49a7a;
+    background: var(--kremi);
+    color: var(--qershia);
+    text-align: center;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    letter-spacing: 3px;
+    line-height: 1.5;
+}
+.libri-dy {
+    top: 27px;
+    left: 112px;
+    transform: rotate(12deg);
+    background: #d2a984;
+}
+
+.ylli-art {
+    position: absolute;
+    color: #f2d9bd;
+    font-size: 30px;
+}
+
+.ylli-nje {
+    top: 0;
+    right: 8px;
+}
+
+.ylli-dy {
+    bottom: 0;
+    left: 5px;
+}
