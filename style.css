@@ -221,3 +221,80 @@ h3{
     bottom: 0;
     left: 5px;
 }
+.blloku-seksion{
+  margin-top: 34px;
+}
+.titulli-seksion{
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+.titulli-seksion .mbititulli{
+  margin-bottom: 7px;
+}
+.e-zbehte{
+  color: var(--e-kafte);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.slajderi{
+  position: relative;
+  min-height: 205px;
+  padding: 10px 30px 68px;
+  border: 1px solid var(--vija);
+  border-radius: 18px;
+  background: var(--e-bardh);
+}
+.slajdi{
+  display: none;
+  align-items: center;
+  gap: 24px;
+  min-height: 110px;
+}
+.slajdi.aktiv{
+  display: flex;
+}
+.numri-slajdit{
+  align-self: flex-start;
+  color: #a98c7a;
+  font-size: 11px;
+}
+.ikona-slajdit{
+  display:grid;
+  place-items: center;
+  flex: 0 0 75px;
+  height: 75px;
+  border-radius: 20px;
+  background: var(--kremi);
+  font-size: 34px;
+}
+.slajdi h3{
+  margin:0 0 8px;
+}
+.slajdi p{
+  margin:0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--e-kafte);
+  max-width: 650px;
+}
+.kontrolli-slajderit{
+  position: absolute;
+  bottom: 18px;
+  right: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.butoni-rrumbullak{
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--qershia);
+  color: var(--kremi);
+  cursor: pointer;
+  font-size: 17px;
+}
