@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Mate | Register</title>
+  <link rel="stylesheet" href="css/stili.css">
+</head>
+<body>
+  <header class="koka-faqes">
+    <a class="logoja" href="index.html">
+        <span class="shenja-logos">
+            ✦
+        </span> 
+        Study Mate
+    </a>
+    <nav class="navigimi-kryesor" aria-label="Navigimi kryesor">
+      <a href="index.html">
+        Ballina
+      </a>
+      <a href="detyrat.html">
+        Detyrat
+    </a>
+    <a href="plani.html">
+        Plani
+    </a>
+      <a href="kycu.html">
+        Login
+    </a>
+    <a class="aktiv" href="regjistrohu.html">
+        Register
+    </a>
+    <a href="cilesimet.html">
+        Settings
+    </a>
+    </nav>
+  </header>
+  <main class="kontejneri kontejneri-autentikimit">
+    <section class="karta-autentikimit">
+      <div class="titulli-autentikimit">
+        <p class="mbititulli">
+            BASHKOHU ME NE
+        </p>
+        <h1>
+            Krijo llogarinë 
+            <em>
+                tënde.
+            </em>
+        </h1>
+        <p class="e-zbehte">
+            Organizo studimet dhe përcjell progresin tënd.
+        </p>
+      </div>
+      <form id="formaRegjistrimit" class="forma-vertikale">
+        <div class="rreshti-formes">
+          <label class="fusha">
+            Emri
+            <input id="emri" type="text" placeholder="Emri" required>
+        </label>
+          <label class="fusha">
+            Mbiemri
+            <input id="mbiemri" type="text" placeholder="Mbiemri" required>
+          </label>
+        </div>
+        <label class="fusha">
+          Email
+          <input id="emailiRegjistrimit" type="email" placeholder="emri@email.com" required>
+        </label>
+        <label class="fusha">
+          Fjalëkalimi
+          <span class="mbulesa-fjalekalimit">
+            <input id="fjalekalimiRegjistrimit" type="password" placeholder="Minimumi 6 karaktere" minlength="6" required>
+            <button class="shfaq-fjalekalimin" type="button" data-objektivi="fjalekalimiRegjistrimit">
+                Shfaq
+            </button>
+          </span>
+        </label>
+        <label class="fusha">
+            Drejtimi i studimit
+          <select id="drejtimiStudimit" required>
+            <option value="">
+            Zgjedh drejtimin
+        </option>
+        <option>
+            Shkenca Kompjuterike
+        </option>
+        <option>
+            Inxhinieri
+        </option>
+        <option>
+            Ekonomi
+        </option>
+        <option>
+            Tjetër
+        </option>
+      </select>
+    </label>
+    <fieldset class="grupi-radio">
+        <legend>
+            Preferenca e studimit
+        </legend>
+        <label>
+            <input type="radio" name="preferencaStudimit" value="Individual" required>
+             Individual
+        </label>
+        <label>
+            <input type="radio" name="preferencaStudimit" value="Në grup">
+             Në grup
+        </label>
+    </fieldset>
+        <label class="etiketa-zgjedhjes">
+            <input id="pranoKushtet" type="checkbox" required>
+            Pranoj kushtet e përdorimit
+        </label>
+    <button class="butoni butoni-erret butoni-i-plote" type="submit">
+        Krijo llogari
+    </button>
+    <p id="mesazhiRegjistrimit" class="mesazhi-formes" aria-live="polite">
+
+    </p>
+      </form>
+      <p class="kalimi-autentikimit">
+        Ke llogari? 
+        <a href="kycu.html">
+            Kyçu këtu
+        </a>
+        .
+    </p>
+    </section>
+  </main>
+  <footer class="fundi-faqes">
+    <p>
+        Study Mate 
+        <span>
+            ♥
+        </span>
+         Mëso me plan, arrij me vetëbesim.
+        </p>
+    </footer>
+</body>
+</html>
