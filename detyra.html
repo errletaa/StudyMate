@@ -7,35 +7,139 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="koka-faqes">
-    <a class="logoja" href="index.html"><span class="shenja-logos">✦</span> Study Mate</a>
+  <header class="faqja-kryesore">
+    <a class="logoja" href="index.html">
+      <span class="shenja-logos">
+        ✦
+      </span>
+       Study Mate
+      </a>
     <nav class="navigimi-kryesor" aria-label="Navigimi kryesor">
-      <a href="index.html">Ballina</a><a class="aktiv" href="detyrat.html">Detyrat</a>
-      <a href="plani.html">Plani</a><a href="kycu.html">Login</a><a href="regjistrohu.html">Register</a><a href="cilesimet.html">Settings</a>
+      <a href="index.html">Ballina</a>
+      <a class="aktiv" href="detyrat.html">
+        Detyrat
+      </a>
+      <a href="plani.html">
+        Plani
+      </a>
+      <a href="kycu.html">
+        Login
+      </a>
+      <a href="regjistrohu.html">
+        Register
+      </a>
+      <a href="cilesimet.html">
+        Settings
+      </a>
     </nav>
   </header>
 
   <main class="kontejneri kontejneri-faqes">
-    <section class="hyrja-faqes"><p class="mbititulli">MENAXHO PËRGJEGJËSITË</p><h1>Lista e <em>detyrave.</em></h1><p class="teksti-baneri">Shto detyrat, cakto lëndën dhe përcjell progresin tënd.</p></section>
+    <section class="hyrja-faqes">
+      <p class="mbititulli">
+        MENAXHO PËRGJEGJËSITË
+      </p>
+      <h1>
+        Lista e 
+        <em>
+          detyrave.
+        </em>
+      </h1>
+      <p class="teksti-baneri">
+        Shto detyrat, cakto lëndën dhe përcjell progresin tënd.
+      </p>
+    </section>
     <section class="paneli">
-      <div class="titulli-seksionit"><div><p class="mbititulli">LISTA JOTE</p><h2>Detyrat e mia</h2></div><span class="etiketa" id="totaliDetyrave">0 detyra</span></div>
+      <div class="titulli-seksionit">
+        <div>
+          <p class="mbititulli">
+            LISTA JOTE
+          </p>
+          <h2>
+            Detyrat e mia
+          </h2>
+        </div>
+        <span class="etiketa" id="totaliDetyrave">
+          0 detyra
+        </span>
+      </div>
       <form id="formaDetyrave" class="forma-detyrave">
-        <label class="fusha zgjerohet">Detyra<input id="emriDetyres" type="text" placeholder="p.sh. Përfundo ushtrimet e Java" maxlength="90" required></label>
-        <label class="fusha">Lënda<select id="lendaDetyres"><option>Programim</option><option>Matematikë</option><option>Inxhinieri</option><option>Gjuhë angleze</option><option>Tjetër</option></select></label>
-        <label class="fusha">Afati<input id="dataDetyres" type="date"></label>
-        <button class="butoni butoni-erret dergo-formen" type="submit">Shto detyrën +</button>
+        <label class="fusha zgjerohet">
+          Detyra
+          <input id="emriDetyres" type="text" placeholder="p.sh. Përfundo ushtrimet e Java" maxlength="90" required>
+        </label>
+        <label class="fusha">
+          Lënda
+          <select id="lendaDetyres">
+          <option>
+          Programim 
+        </option>
+          <option>
+            Matematikë
+            
+          </option>
+          <option>
+            Inxhinieri
+            
+          </option>
+          <option>
+            Gjuhë angleze
+
+          </option>
+          <option>
+            Tjetër
+
+          </option>
+        </select>
+        </label>
+        <label class="fusha">
+          Afati
+          <input id="dataDetyres" type="date">
+        </label>
+        <button class="butoni butoni-erret dergo-formen" type="submit">
+          Shto detyrën +
+
+        </button>
       </form>
       <div class="rreshti-filtrave">
-        <button class="butoni-filtrit aktiv" type="button" data-filtri="te-gjitha">Të gjitha</button>
-        <button class="butoni-filtrit" type="button" data-filtri="ne-pritje">Në pritje</button>
-        <button class="butoni-filtrit" type="button" data-filtri="perfunduar">Të përfunduara</button>
+        <button class="butoni-filtrit aktiv" type="button" data-filtri="te-gjitha">
+          Të gjitha
+
+        </button>
+        <button class="butoni-filtrit" type="button" data-filtri="ne-pritje">
+          Në pritje
+
+        </button>
+        <button class="butoni-filtrit" type="button" data-filtri="perfunduar">
+          Të përfunduara
+
+        </button>
       </div>
-      <ul id="listaDetyrave" class="lista-detyrave"></ul>
-      <p id="detyratBosh" class="gjendje-boshe">Nuk ka detyra për t'u shfaqur. Shto detyrën e parë!</p>
+      <ul id="listaDetyrave" class="lista-detyrave">
+
+      </ul>
+      <p id="detyratBosh" class="gjendje-boshe">
+        Nuk ka detyra për t'u shfaqur. Shto detyrën e parë!
+
+      </p>
     </section>
-    <aside class="kutia-keshilles"><strong>Një këshillë:</strong> Fillo me detyrën më të rëndësishme dhe puno hap pas hapi.</aside>
+    <aside class="kutia-keshilles">
+      <strong>
+      Një këshillë:
+
+    </strong>
+       Fillo me detyrën më të rëndësishme dhe puno hap pas hapi.
+    </aside>
   </main>
 
-  <footer class="fundi-faqes"><p>Study Mate <span>♥</span> Mëso me plan, arrij me vetëbesim.</p></footer>
+  <footer class="fundi-faqes">
+    <p>
+    Study Mate 
+    <span>
+      ♥
+    </span>
+     Mëso me plan, arrij me vetëbesim.
+    </p>
+  </footer>
 </body>
 </html>

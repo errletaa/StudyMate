@@ -9,42 +9,155 @@
 </head>
 <body>
   <header class="koka-faqes">
-    <a class="logoja" href="index.html"><span class="shenja-logos">✦</span> Study Mate</a>
+    <a class="logoja" href="index.html">
+      <span class="shenja-logos">
+      ✦
+    </span>
+       Study Mate
+    </a>
     <nav class="navigimi-kryesor" aria-label="Navigimi kryesor">
-      <a href="index.html">Ballina</a><a href="detyrat.html">Detyrat</a>
-      <a class="aktiv" href="plani.html">Plani</a><a href="kycu.html">Login</a><a href="regjistrohu.html">Register</a><a href="cilesimet.html">Settings</a>
+      <a href="index.html">Ballina</a><a href="detyrat.html">
+        Detyrat
+      </a>
+      <a class="aktiv" href="plani.html">
+        Plani
+      </a>
+      <a href="kycu.html">
+        Login
+      </a>
+      <a href="regjistrohu.html">
+        Register
+      </a>
+      <a href="cilesimet.html">
+        Settings
+      </a>
     </nav>
   </header>
-
   <main class="kontejneri kontejneri-faqes">
-    <section class="hyrja-faqes"><p class="mbititulli">PLANIFIKO KOHËN</p><h1>Plani yt i <em>studimit.</em></h1><p class="teksti-baneri">Krijo një orar që të ndihmon të studiosh me qetësi dhe organizim.</p></section>
+    <section class="hyrja-faqes">
+      <p class="mbititulli">
+      PLANIFIKO KOHËN
+    </p>
+      <h1>
+      Plani yt i 
+      <em>
+      studimit.
+    </em>
+    </h1>
+      <p class="teksti-baneri">
+      Krijo një orar që të ndihmon të studiosh me qetësi dhe organizim.
+    </p>
+    </section>
     <section class="struktura-planit">
       <article class="paneli">
-        <div class="titulli-seksionit"><div><p class="mbititulli">SHTO AKTIVITET</p><h2>Orari im</h2></div></div>
+        <div class="titulli-seksionit">
+          <div>
+          <p class="mbititulli">
+          SHTO AKTIVITET
+        </p>
+          <h2>
+          Orari im
+        </h2>
+        </div>
+      </div>
         <form id="formaPlanit" class="forma-vertikale">
-          <label class="fusha">Aktiviteti<input id="titulliPlanit" type="text" placeholder="p.sh. Mësim Java" required maxlength="70"></label>
+          <label class="fusha">
+            Aktiviteti
+            <input id="titulliPlanit" type="text" placeholder="p.sh. Mësim Java" required maxlength="70">
+          </label>
           <div class="rreshti-formes">
-            <label class="fusha">Lënda<select id="lendaPlanit"><option>Programim</option><option>Matematikë</option><option>Inxhinieri</option><option>Tjetër</option></select></label>
-            <label class="fusha">Data<input id="dataPlanit" type="date" required></label>
+            <label class="fusha">
+              Lënda
+              <select id="lendaPlanit">
+              <option>
+              Programim
+            </option>
+              <option>
+              Matematikë
+            </option>
+              <option>
+              Inxhinieri
+            </option>
+              <option>
+              Tjetër
+            </option>
+            </select>
+            </label>
+            <label class="fusha">
+              Data
+              <input id="dataPlanit" type="date" required>
+            </label>
           </div>
           <div class="rreshti-formes">
-            <label class="fusha">Ora e fillimit<input id="fillimiPlanit" type="time" required></label>
-            <label class="fusha">Ora e përfundimit<input id="perfundimiPlanit" type="time" required></label>
+            <label class="fusha">
+              Ora e fillimit
+              <input id="fillimiPlanit" type="time" required>
+            </label>
+            <label class="fusha">
+              Ora e përfundimit
+              <input id="perfundimiPlanit" type="time" required>
+            </label>
           </div>
-          <button class="butoni butoni-erret" type="submit">Shto në plan +</button>
+          <button class="butoni butoni-erret" type="submit">
+            Shto në plan +          
+          </button>
         </form>
       </article>
       <article class="paneli">
-        <div class="titulli-seksionit"><div><p class="mbititulli">AKTIVITETET E PLANIFIKUARA</p><h2>Seancat e studimit</h2></div></div>
-        <div id="listaPlanit" class="lista-planit"></div>
-        <p id="planiBosh" class="gjendje-boshe">Ende nuk ke shtuar seanca studimi.</p>
+        <div class="titulli-seksionit">
+          <div>
+          <p class="mbititulli">
+          AKTIVITETET E PLANIFIKUARA          
+        </p>
+          <h2>
+          Seancat e studimit          
+        </h2>
+        </div>
+      </div>
+        <div id="listaPlanit" class="lista-planit">          
+        </div>
+        <p id="planiBosh" class="gjendje-boshe">
+          Ende nuk ke shtuar seanca studimi.        
+        </p>
       </article>
     </section>
     <section class="paneli-fokusit paneli">
-      <div><p class="mbititulli">PËRQENDRIM</p><h2>Pomodoro Timer</h2><p class="e-zbehte">25 minuta fokus, pastaj një pushim i shkurtër.</p></div>
-      <div class="zona-kohemates"><strong id="ekraniKohemates">25:00</strong><div class="butonat-kohemates"><button id="fillimiKohemates" class="butoni butoni-erret" type="button">Fillo</button><button id="rivendosKohemates" class="butoni butoni-kontur" type="button">Rivendos</button></div><p id="mesazhiKohemates" class="e-zbehte">Gati për të filluar?</p></div>
+      <div><p class="mbititulli">
+        PËRQENDRI       
+      </p>
+        <h2>
+        Pomodoro Timer       
+      </h2>
+        <p class="e-zbehte">
+        25 minuta fokus, pastaj një pushim i shkurtër.       
+      </p>
+      </div>
+      <div class="zona-kohemates">
+        <strong id="ekraniKohemates">
+        25:00       
+      </strong>
+        <div class="butonat-kohemates">
+        <button id="fillimiKohemates" class="butoni butoni-erret" type="button">
+        Fillo       
+      </button>
+        <button id="rivendosKohemates" class="butoni butoni-kontur" type="button">
+        Rivendos       
+      </button>
+      </div>
+      <p id="mesazhiKohemates" class="e-zbehte">
+        Gati për të filluar?       
+      </p>
+    </div>
     </section>
   </main>
-  <footer class="fundi-faqes"><p>Study Mate <span>♥</span> Mëso me plan, arrij me vetëbesim.</p></footer>
+  <footer class="fundi-faqes">
+    <p>
+    Study Mate 
+    <span>
+    ♥    
+  </span>
+     Mëso me plan, arrij me vetëbesim.
+  </p>
+  </footer>
 </body>
 </html>
