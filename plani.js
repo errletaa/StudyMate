@@ -50,3 +50,65 @@ document.addEventListener("DOMContentLoaded", () => {
       alert("Ora e përfundimit duhet të jetë pas orës së fillimit.");
       return;
     }
+
+    const planet = merrPlanet();
+    planet.push({
+      id: Date.now(),
+      titulli: document.getElementById("titulliPlanit").value.trim(),
+      lenda: document.getElementById("lendaPlanit").value,
+      data: fushaDates.value,
+      fillimi,
+      fundi
+    });
+    localStorage.setItem("studyMatePlanet", JSON.stringify(planet));
+    forma.reset();
+    fushaDates.value = dataESotme();
+    shfaqPlanet();
+  });
+
+  const ekrani = document.getElementById("ekraniKohemates");
+  const butoniFillo = document.getElementById("fillimiKohemates");
+  const butoniRivendos = document.getElementById("rivendosKohemates");
+  const mesazhi = document.getElementById("mesazhiKohemates");
+  let sekondat = 25 * 60;
+  let intervali = null;
+
+  function perditesoKohemates() {
+    ekrani.textContent = `${String(Math.floor(sekondat / 60)).padStart(2, "0")}:${String(sekondat % 60).padStart(2, "0")}`;
+  }
+
+  butoniFillo.addEventListener("click", () => {
+    if (intervali) {
+      clearInterval(intervali);
+      intervali = null;
+      butoniFillo.textContent = "Vazhdo";
+      mesazhi.textContent = "Kohëmatësi u ndal.";
+      return;
+    }
+    butoniFillo.textContent = "Pauzë";
+    mesazhi.textContent = "Përqendrohu!";
+    intervali = setInterval(() => {
+      sekondat--;
+      perditesoKohemates();
+      if (sekondat <= 0) {
+        clearInterval(intervali);
+        intervali = null;
+        sekondat = 0;
+        butoniFillo.textContent = "Përfundoi";
+        mesazhi.textContent = "Shkëlqyeshëm! Bëj një pushim.";
+      }
+    }, 1000);
+  });
+
+  butoniRivendos.addEventListener("click", () => {
+    clearInterval(intervali);
+    intervali = null;
+    sekondat = 25 * 60;
+    butoniFillo.textContent = "Fillo";
+    mesazhi.textContent = "Gati për të filluar?";
+    perditesoKohemates();
+  });
+
+  shfaqPlanet();
+  perditesoKohemates();
+});
