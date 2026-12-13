@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const fshij = document.createElement("button");
       fshij.type = "button";
       fshij.className = "fshij-planin";
-      fshij.textContent = "x";
+      fshij.textContent = "×";
       fshij.setAttribute("aria-label", "Fshij aktivitetin");
       fshij.addEventListener("click", () => {
         localStorage.setItem("studyMatePlanet", JSON.stringify(merrPlanet().filter(elementi => elementi.id !== plani.id)));
