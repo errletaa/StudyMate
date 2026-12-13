@@ -1,3 +1,3 @@
 # StudyMate
-#Erleta Visoqi
-#Fledi Shabani
+Erleta Visoqi
+Fledi Shabani
