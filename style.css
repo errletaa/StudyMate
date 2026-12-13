@@ -991,7 +991,7 @@ select:focus {
     }
 }
 
-/* Settings dhe Dark Mode */
+
 
 .paneli-cilesimeve {
     max-width: 760px;
@@ -1118,3 +1118,4 @@ html[data-tema="erret"] .elementi-detyres {
 html[data-tema="erret"] .zgjedhja-temes.zgjedhur {
     border-color: #d5a99a;
 }
+
